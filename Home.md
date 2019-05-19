@@ -36,5 +36,5 @@ https://github.com/wonleing/AI_number_recognize/blob/master/numberrec.py
 
 ![](https://github.com/wonleing/AI_number_recognize/blob/master/result.jpg?raw=true)
 
-实际运行中需要设置裁减尺寸、你的登录信息及服务地址等。详细的说明都在写代码注释里。
+实际运行中需要设置裁减尺寸、你的登录信息及服务地址等。详细的说明及代码解析都在写代码注释里，这里就不贴出来分析了。
 另外，因为我是随便找了一张验证码图片，与训练过程使用的图差别非常大，所以识别结果并不精准。这可以通过你在训练服务中增加你实际中遇到的样例来提高精准度。这部分内容以后再做补充。
