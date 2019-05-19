@@ -20,7 +20,8 @@ https://github.com/huaweicloud/ModelArts-Lab/tree/master/%E7%BB%BC%E5%90%88AI%E5
 
 1. 过程中需要下载三个文件，千万不要直接点击文档中的链接进行另存为，直接下载的是一个html页面。为方便下载我已经做好了这三个文件的web下载链接，点击http://123.206.26.34/html/ai/ 查看文件列表。
 
-2. 创建数据集时首先要新建桶（可以下载OBS客户端，以后上传东西会方便一些，不想下载的可以直接使用web https://storage.huaweicloud.com/obs/），按文档指引导入Mnist-Data-Set数据集时要选中这个新建的桶，然后在桶中新建文件夹mnist（注意一定要使用这个文件夹名），选中该文件夹后才能确定。
+2. 创建数据集时首先要新建桶（可以下载OBS客户端，以后上传东西会方便一些，不想下载的可以直接使用网页版 https://storage.huaweicloud.com/obs/
+），按文档指引导入Mnist-Data-Set数据集时要选中这个新建的桶，然后在桶中新建文件夹mnist（注意一定要使用这个文件夹名），选中该文件夹后才能确定。
 ![](http://wx4.sinaimg.cn/mw690/558fe6e3ly1g36lyaf22xj20ic087t94.jpg)
 
 3. 按文档步骤训练完成后，在OBS文件系统的log文件夹中会自动生成一个model的目录（千万不要自己创建，如果没有生成一定是之前的步骤有误），customize_service.py和config.json一定要放进这个model文件夹。如下图。否则系统会提示创建了一个新的config，然后你就不能上传图进行预测了。
